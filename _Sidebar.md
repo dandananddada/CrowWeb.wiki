@@ -1,5 +1,5 @@
 ### 目录
-- 前端                                     
+- 基础                                     
   - 结构
     + [HTMl基础](HTML基础)
   - 样式
@@ -9,8 +9,12 @@
     + CSS预编译工具
       - [Sass](Sass)
   - 动态
-    + [Js基础](JS基础)
+    + [JS基础](JS基础)
     + [jQuery](jQuery)
-- 编辑器
-   + [Sublime](sublime)
-   + [Vim](Vim)
+- 工具
+  - 编辑器
+    + [Sublime](sublime)
+    + [Vim](Vim)
+  - 自动化工具
+    +[Gulp](gulp)
+    +[Grunt](Grunt)

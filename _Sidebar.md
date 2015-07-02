@@ -11,3 +11,6 @@
   - 动态
     + [Js基础](JS基础)
     + [jQuery](jQuery)
+- 编辑器
+   + [Sublime](sublime)
+   + [Vim](Vim)

@@ -1,5 +1,8 @@
 ####Bootstrap
 
+[Bootstrap官网](http://getbootstrap.com/)
+[Bootstrap中文网](http://www.bootcss.com/)
+
 **HTML5文档类型**
 
 Bootstrap使用到的某些HTML元素和CSS属性需要将页面设置为HTML5文档类型。在你项目中的每个页面都要参照下面的格式进行设置。

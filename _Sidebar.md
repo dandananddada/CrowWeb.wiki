@@ -16,5 +16,7 @@
     + [Sublime](sublime)
     + [Vim](Vim)
   - 自动化工具
+    + [Bower](Bower)
     + [Grunt](Grunt)
     + [Gulp](Gulp)
+    + [Yeoman](Yeoman)

@@ -6,7 +6,7 @@
     + [CSS基础](CSS基础)
     - [CSS框架](http://usablica.github.io/front-end-frameworks/compare.html)
       + [Bootstrap](Bootstrap)
-    + CSS预编译工具
+    + CSS预处理工具
       - [Sass](Sass)
   - 动态
     + [JS基础](JS基础)

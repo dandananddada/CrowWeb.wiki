@@ -16,5 +16,5 @@
     + [Sublime](sublime)
     + [Vim](Vim)
   - 自动化工具
-    +[Gulp](gulp)
-    +[Grunt](Grunt)
+    + [Gulp](gulp)
+    + [Grunt](Grunt)

@@ -69,7 +69,7 @@ HTTP/1.0 200 OK
 |301|Moved Permanently|永久重定向
 |302|Moved Temporarily|临时重定向
 |303|See Other|重定向
-|304|Not Modified|从混存读取
+|304|Not Modified|从缓存读取
 |401|CheckUpDown|未授权
 |404|Not Found|资源不存在
 |500|Server Error|服务器错误

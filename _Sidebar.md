@@ -11,6 +11,7 @@
   - 动态
     + [JS基础](JS基础)
     + [jQuery](jQuery)
+  - HTTP
 - 工具
   - 编辑器
     + [Sublime](sublime)

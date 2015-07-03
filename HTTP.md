@@ -1,5 +1,9 @@
 Http是应用于万维网的网络传输协议。
 
+参考资料
+[HTTP Made Really Easy](http://www.jmarshall.com/easy/http/#httpspec)
+[HTTP Watch](http://www.httpwatch.com/httpgallery/)
+
 ####HTTP
 
 http(Hypertext Transfer Protocol)超文本传输协议是一种网络协议用于Web端传输数据和文件。

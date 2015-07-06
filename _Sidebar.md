@@ -26,5 +26,5 @@
     + [Bower](Bower)
     + [Grunt](Grunt)
     + [Gulp](Gulp)
-    + [Yeoman](Yeoman)
+    + [Yeoman](http://yeoman.io/)
 - [编码规范](http://codeguide.bootcss.com/)

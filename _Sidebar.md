@@ -2,6 +2,10 @@
 - 基础                                     
   - 结构
     + [HTMl基础](HTML基础)
+  - 模板引擎
+    + [Handlebars](http://handlebarsjs.com/)
+    + [Haml](http://haml.info/)
+    + [Jade](http://jade-lang.com/)
   - 样式
     + [CSS基础](CSS基础)
     - [CSS框架](http://usablica.github.io/front-end-frameworks/compare.html)

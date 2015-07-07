@@ -43,6 +43,7 @@ Compass是一个开源的CSS Authoring Framework。
 
 ####模块
 compass提供五个模块，每个模块对应不同的功能如下表。
+
 |模块名称|模块作用
 |:--|:--
 |css3| 常用css属性模块

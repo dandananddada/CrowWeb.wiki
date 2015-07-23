@@ -15,7 +15,8 @@
         - [Compass](Compass)
       - [Less](http://lesscss.org/)
   - 动态
-    + [JS基础](JS基础)
+    + JavaScript
+      - [JavaScript概述](JavaScript概述)
     + [jQuery](jQuery)
   - [HTTP](HTTP)
 - 工具

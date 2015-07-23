@@ -1,5 +1,3 @@
-###JavaScript概述
-
 ####什么是JavaScript
 
 JavaScript是一门解释型脚本语言，在Web开发中通常用它来增强网页与应用程序之间的交互。

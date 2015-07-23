@@ -18,6 +18,8 @@
     + JavaScript
       - [JavaScript概述](JavaScript概述)
       - [词法结构](词法结构)
+      - [变量和作用域](变量和作用域)
+      - [数据类型](数据类型)
     + [jQuery](jQuery)
   - [HTTP](HTTP)
 - 工具

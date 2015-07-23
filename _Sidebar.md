@@ -17,6 +17,7 @@
   - 动态
     + JavaScript
       - [JavaScript概述](JavaScript概述)
+      - [词法结构](词法结构)
     + [jQuery](jQuery)
   - [HTTP](HTTP)
 - 工具

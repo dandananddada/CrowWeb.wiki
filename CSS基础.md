@@ -172,9 +172,10 @@ class和id是自定义的外观样式。
 ||	left/right	|不允许左/右浮动|
 ||	both|	不允许浮动|
 |定位|
-|position|	relative|	基准点为区块左上角|
-||absolute	|基准点为页面左上角|
-||	static|	默认位置不设置|
+|position|	relative|	相对定位|
+||absolute	|绝对定位|
+||	static|	静态定位|
+||	fixed|	固定定位|
 |left	|像素/百分比/auto	|以基准点定位居左
 |right	|像素/百分比/auto	|以基准点定位居右
 |top|	像素/百分比/auto|	以基准点定位居上
@@ -487,5 +488,4 @@ a:link{color:blue;}      	input:focus{background-color:yellow;}
 |`<div adopt*="*"><*> content</*></div>` |	区块，区块内可以调用其他样式|`<div class="A"><p> A block</p></div>`
 |`DivLabel{content:style;} <DivLabel> <*>content<*> <DivLabel>`|自定义标签,源自Xml，可以自定义标签及其样式从而实现代码样式的结构化|`A{color:red;} <a> <p>Red font</p> </a>`|
 |`label:attribute {content:style;}` |伪类，对标签属性样式的定义|	`A:a{color:red;}`
-
 

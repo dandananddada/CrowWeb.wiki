@@ -42,4 +42,7 @@
     + [Grunt](Grunt)
     + [Gulp](Gulp)
     + [Yeoman](http://yeoman.io/)
+  - 代码管理工具
+    + [Git](Git)
+    
 - [编码规范](http://codeguide.bootcss.com/)
